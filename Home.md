@@ -3,13 +3,13 @@ Welcome to the Schilder-Generator wiki!
 **Installation**
 
 * [[Downloading UberStrike]]
-* [[Installation-Client|Client]]
-* [[Installation-Server|Server]]
+* [[Client|Installation-Client]]
+* [[Server|Installation-Server]]
 
 **Configuration**
 
-* [[Configuration-Client|Client]]
-* [[Configuration-Server|Server]]
+* [[Client|Configuration-Client]]
+* [[Server|Configuration-Server]]
     * Setting up HTTPS/SSL
 
 **Building**
